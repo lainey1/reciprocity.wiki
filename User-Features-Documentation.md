@@ -1,5 +1,3 @@
-## User Features
-
 1. **Create Recipes**
 
    - Description: Users can add new recipes with detailed instructions, ingredients, and images.
