@@ -1,6 +1,4 @@
-## React Store Documentation
-
-### Store Structure
+## Store Structure
 
 ```javascript
 {
@@ -19,14 +17,14 @@
 }
 ```
 
-### Actions and Reducers
+## Actions and Reducers
 
 1. Recipes Slice
    - `fetchRecipes`: Fetches all recipes from the API.
    - `addRecipe`: Adds a new recipe to the state.
    - `updateRecipe`: Updates an existing recipe in the state.
 
-### Example Flows
+## Example Flows
 
 - User clicks "Save Recipe" -> addRecipe action dispatched.
 - Reducer updates the recipes.all array with the new recipe.
